@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crumb & Co. Artisan Bakery | Contact</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Crumb<span>&</span>Co.</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">&#9776;</button>
+      <nav id="mainNav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Contact Us</h1>
+      <p>Questions, cake orders or feedback? We'd love to hear from you.</p>
+    </div>
+  </section>
+
+  <section class="container contact-section">
+
+    <!-- CONTACT DETAILS -->
+    <div class="contact-info">
+      <h2>Visit or Call</h2>
+      <p><strong>Address:</strong> Main Street, Town Centre</p>
+      <p><strong>Phone:</strong> +254 700 000 000</p>
+      <p><strong>Email:</strong> hello@crumbandco.example</p>
+      <h3>Opening Hours</h3>
+      <ul>
+        <li>Monday to Friday: 6:00 AM to 7:00 PM</li>
+        <li>Saturday: 6:00 AM to 5:00 PM</li>
+        <li>Sunday: 7:00 AM to 1:00 PM</li>
+      </ul>
+    </div>
+
+    <!-- CONTACT FORM -->
+    <div class="contact-form-box">
+      <h2>Send a Message</h2>
+      <form id="contactForm" novalidate>
+
+        <label for="fullName">Full Name</label>
+        <input type="text" id="fullName" placeholder="Your name">
+        <small class="error" id="nameError"></small>
+
+        <label for="email">Email</label>
+        <input type="text" id="email" placeholder="you@example.com">
+        <small class="error" id="emailError"></small>
+
+        <label for="phone">Phone (optional)</label>
+        <input type="text" id="phone" placeholder="0712345678">
+        <small class="error" id="phoneError"></small>
+
+        <label for="subject">Subject</label>
+        <select id="subject">
+          <option value="">-- Select a subject --</option>
+          <option value="order">Cake Order</option>
+          <option value="delivery">Delivery Question</option>
+          <option value="feedback">Feedback</option>
+          <option value="careers">Careers</option>
+        </select>
+        <small class="error" id="subjectError"></small>
+
+        <label for="message">Message</label>
+        <textarea id="message" rows="5" maxlength="300" placeholder="Write your message..."></textarea>
+        <small class="char-count" id="charCount">0 / 300</small>
+        <small class="error" id="messageError"></small>
+
+        <button type="submit" class="btn btn-solid">Send Message</button>
+        <p id="formSuccess"></p>
+      </form>
+    </div>
+
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Crumb & Co. Artisan Bakery. All rights reserved.</p>
+      <p><a href="portal/login.php">Staff Portal</a></p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

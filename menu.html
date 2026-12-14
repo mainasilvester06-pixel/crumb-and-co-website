@@ -1,0 +1,388 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the freshly baked breads, pastries and cakes at Crumb & Co. Artisan Bakery.">
+  <title>Our Menu | Crumb & Co.</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+
+      <a href="index.html" class="logo">
+        Crumb<span>&</span>Co.
+        <small>ARTISAN BAKERY</small>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+        &#9776;
+      </button>
+
+      <nav id="mainNav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html" class="active">Our Menu</a></li>
+          <li><a href="about.html">Our Story</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="contact.html" class="header-order-btn">Get in Touch</a>
+
+    </div>
+  </header>
+
+
+  <!-- Menu Introduction -->
+  <section class="menu-hero">
+    <div class="menu-hero-overlay"></div>
+
+    <div class="container menu-hero-content">
+      <span class="eyebrow">MADE FRESH, MADE WITH LOVE</span>
+
+      <h1>Good things<br>come from the oven.</h1>
+
+      <p>
+        From beautifully golden pastries to freshly baked bread,
+        discover something delicious in every bite.
+      </p>
+
+      <a href="#our-products" class="menu-hero-btn">
+        Explore Our Menu <span>&darr;</span>
+      </a>
+    </div>
+  </section>
+
+
+  <!-- Product Menu -->
+  <section class="premium-menu-section" id="our-products">
+
+    <div class="container">
+
+      <div class="menu-heading">
+        <span class="eyebrow">THE CRUMB & CO. COLLECTION</span>
+        <h2>Fresh from our kitchen</h2>
+        <p>
+          Thoughtfully prepared, beautifully baked and always worth sharing.
+        </p>
+      </div>
+
+
+      <!-- Category Filters -->
+      <div class="filter-bar premium-filter-bar">
+
+        <button class="filter-btn active" data-filter="all">
+          All Products
+        </button>
+
+        <button class="filter-btn" data-filter="bread">
+          Breads
+        </button>
+
+        <button class="filter-btn" data-filter="pastry">
+          Pastries
+        </button>
+
+        <button class="filter-btn" data-filter="cake">
+          Cakes
+        </button>
+
+      </div>
+
+
+      <!-- Product Grid -->
+      <div class="menu-grid premium-menu-grid">
+
+        <!-- Bread 1 -->
+        <article class="menu-item premium-menu-item" data-category="bread">
+
+          <div class="product-image">
+            <img
+              src="https://images.unsplash.com/photo-1767065888005-cdbfcb4619c3?auto=format&fit=crop&w=800&q=85"
+              alt="Freshly baked artisan sourdough bread"
+              loading="lazy"
+            >
+            <span class="product-tag">CUSTOMER FAVOURITE</span>
+          </div>
+
+          <div class="product-details">
+            <div class="product-title-row">
+              <h3>Sourdough Loaf</h3>
+              <span class="price">KES 350</span>
+            </div>
+            <p>24-hour fermented with a crisp golden crust and a beautifully soft centre.</p>
+            <span class="product-category">ARTISAN BREAD</span>
+          </div>
+
+        </article>
+
+
+        <!-- Bread 2 -->
+        <article class="menu-item premium-menu-item" data-category="bread">
+
+          <div class="product-image">
+            <img
+              src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=85"
+              alt="Fresh whole wheat bread"
+              loading="lazy"
+            >
+          </div>
+
+          <div class="product-details">
+            <div class="product-title-row">
+              <h3>Whole Wheat Bread</h3>
+              <span class="price">KES 120</span>
+            </div>
+            <p>Soft, hearty and full of fibre. A wholesome everyday favourite.</p>
+            <span class="product-category">FRESHLY BAKED</span>
+          </div>
+
+        </article>
+
+
+        <!-- Bread 3 -->
+        <article class="menu-item premium-menu-item" data-category="bread">
+
+          <div class="product-image">
+            <img
+              src="https://images.unsplash.com/photo-1716393197312-2a3f9848fa25?auto=format&fit=crop&w=800&q=85"
+              alt="Golden freshly baked garlic herb bread rolls"
+              loading="lazy"
+            >
+          </div>
+
+          <div class="product-details">
+            <div class="product-title-row">
+              <h3>Garlic Herb Rolls</h3>
+              <span class="price">KES 250</span>
+            </div>
+            <p>Six warm rolls brushed with aromatic garlic butter and herbs.</p>
+            <span class="product-category">SIX PIECES</span>
+          </div>
+
+        </article>
+
+
+        <!-- Pastry 1 -->
+        <article class="menu-item premium-menu-item" data-category="pastry">
+
+          <div class="product-image">
+            <img
+              src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=85"
+              alt="Golden flaky butter croissants"
+              loading="lazy"
+            >
+            <span class="product-tag">BEST SELLER</span>
+          </div>
+
+          <div class="product-details">
+            <div class="product-title-row">
+              <h3>Butter Croissant</h3>
+              <span class="price">KES 150</span>
+            </div>
+            <p>Flaky, golden and carefully layered by hand for the perfect bite.</p>
+            <span class="product-category">FRENCH PASTRY</span>
+          </div>
+
+        </article>
+
+
+        <!-- Pastry 2 -->
+        <article class="menu-item premium-menu-item" data-category="pastry">
+
+          <div class="product-image">
+            <img
+              src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?auto=format&fit=crop&w=800&q=85"
+              alt="Freshly baked cinnamon pastry"
+              loading="lazy"
+            >
+          </div>
+
+          <div class="product-details">
+            <div class="product-title-row">
+              <h3>Cinnamon Swirl</h3>
+              <span class="price">KES 180</span>
+            </div>
+            <p>Sweet, tender dough filled with cinnamon sugar and finished with glaze.</p>
+            <span class="product-category">SWEET PASTRY</span>
+          </div>
+
+        </article>
+
+
+        <!-- Pastry 3 -->
+        <article class="menu-item premium-menu-item" data-category="pastry">
+
+          <div class="product-image">
+            <img
+              src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=800&q=85"
+              alt="Chocolate glazed doughnuts"
+              loading="lazy"
+            >
+          </div>
+
+          <div class="product-details">
+            <div class="product-title-row">
+              <h3>Chocolate Doughnut</h3>
+              <span class="price">KES 100</span>
+            </div>
+            <p>Light, fluffy and generously dipped in rich dark chocolate.</p>
+            <span class="product-category">FRESHLY MADE</span>
+          </div>
+
+        </article>
+
+
+        <!-- Cake 1 -->
+        <article class="menu-item premium-menu-item" data-category="cake">
+
+          <div class="product-image">
+            <img
+              src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=85"
+              alt="Beautifully decorated vanilla celebration cake"
+              loading="lazy"
+            >
+            <span class="product-tag">MADE TO ORDER</span>
+          </div>
+
+          <div class="product-details">
+            <div class="product-title-row">
+              <h3>Vanilla Celebration Cake</h3>
+              <span class="price">KES 2,500</span>
+            </div>
+            <p>One-kilogram celebration cake, custom decorated for your special day.</p>
+            <span class="product-category">1 KG · ORDER 2 DAYS AHEAD</span>
+          </div>
+
+        </article>
+
+
+        <!-- Cake 2 -->
+        <article class="menu-item premium-menu-item" data-category="cake">
+
+          <div class="product-image">
+            <img
+              src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=85"
+              alt="Rich chocolate celebration cake"
+              loading="lazy"
+            >
+          </div>
+
+          <div class="product-details">
+            <div class="product-title-row">
+              <h3>Chocolate Fudge Cake</h3>
+              <span class="price">KES 2,800</span>
+            </div>
+            <p>Rich chocolate layers finished with a smooth, indulgent ganache.</p>
+            <span class="product-category">CELEBRATION CAKE</span>
+          </div>
+
+        </article>
+
+
+        <!-- Cake 3 -->
+        <article class="menu-item premium-menu-item" data-category="cake">
+
+          <div class="product-image">
+            <img
+              src="https://images.unsplash.com/photo-1586985289688-ca3cf47d3e6e?auto=format&fit=crop&w=800&q=85"
+              alt="Delicious red velvet cake"
+              loading="lazy"
+            >
+          </div>
+
+          <div class="product-details">
+            <div class="product-title-row">
+              <h3>Red Velvet Slice</h3>
+              <span class="price">KES 300</span>
+            </div>
+            <p>Velvety red sponge topped with smooth cream cheese frosting.</p>
+            <span class="product-category">SOLD BY THE SLICE</span>
+          </div>
+
+        </article>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- Custom Orders -->
+  <section class="custom-order-section">
+
+    <div class="container custom-order-inner">
+
+      <div>
+        <span class="eyebrow">SOMETHING SPECIAL?</span>
+        <h2>Made for your special moments.</h2>
+        <p>
+          Planning a birthday, wedding or celebration?
+          Let us create a cake that makes the occasion unforgettable.
+        </p>
+      </div>
+
+      <a href="contact.html" class="custom-order-btn">
+        Request a Custom Order
+      </a>
+
+    </div>
+
+  </section>
+
+
+  <!-- Footer -->
+  <footer class="modern-footer">
+
+    <div class="container footer-inner">
+
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          Crumb<span>&</span>Co.
+          <small>ARTISAN BAKERY</small>
+        </a>
+
+        <p>
+          Freshly baked happiness, made with care and served with love.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Explore</h4>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Our Menu</a>
+        <a href="about.html">Our Story</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <div class="footer-links">
+        <h4>Get in Touch</h4>
+        <a href="contact.html">Custom Orders</a>
+        <a href="contact.html">Enquiries</a>
+        <a href="portal/login.php">Staff Portal</a>
+      </div>
+
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Crumb & Co. All rights reserved.</p>
+      <p>Made with care, baked with love.</p>
+    </div>
+
+  </footer>
+
+  <script src="js/script.js"></script>
+
+</body>
+</html>
